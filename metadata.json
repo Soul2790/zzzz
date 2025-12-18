@@ -1,0 +1,17 @@
+{
+  "name": "Allocated Balance",
+  "symbol": "PENDING",
+  "description": "Fundamental unit of the solana network",
+  "image": "https://media.discordapp.net/attachments/1125212571197247548/1451257785030541332/solicon_2_1.png?ex=694584a3&is=69443323&hm=2807a03850eca1fb2690196c79ceeb54d87967b3c2c63656f5e65e23b62fba34",
+  "external_url": "https://www.quark.com/",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://media.discordapp.net/attachments/1125212571197247548/1451257785030541332/solicon_2_1.png?ex=694584a3&is=69443323&hm=2807a03850eca1fb2690196c79ceeb54d87967b3c2c63656f5e65e23b62fba34",
+        "type": "image/png"
+      }
+    ],
+    "category": "currency"
+  }
+}
